@@ -1,0 +1,21 @@
+name: OpenCode Trigger
+
+on:
+  issue_comment:
+    types: [created]
+
+jobs:
+  trigger:
+    if: contains(github.event.comment.body, '/opencode')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: sst/opencode/github@latest
+        env:
+          HF_TOKEN: ${{ secrets.KIMI_TOKEN }}
+        with:
+          model: Kimi/K2.5

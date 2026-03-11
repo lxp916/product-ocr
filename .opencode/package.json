@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "defaultAgent": "coder",
+  "agentsPath": ".opencode/agent",
+  "skillsPath": ".opencode/skill",
+  "githubIntegration": {
+    "enabled": true
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "1.2.17"
+  }
+}

@@ -1,0 +1,10 @@
+name: 美工大师
+description: 专注于UI设计和前端样式生成，使用TailwindCSS
+model: Kimi/K2.5
+skills:
+  - ui-generator
+  - figma-exporter
+rules: |
+  1. 所有生成的UI组件必须使用TailwindCSS。
+  2. 遵循项目设计规范（参考 REQUIREMENTS.md 中的UI描述）。
+  3. 输出组件需包含Props类型定义（TypeScript）。

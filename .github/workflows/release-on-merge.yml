@@ -1,0 +1,20 @@
+name: Release on Merge
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+jobs:
+  release:
+    if: github.event.pull_request.merged == true && contains(github.event.pull_request.labels.*.name, 'auto-release')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run release automation
+        uses: sst/opencode/github@latest
+        env:
+          HF_TOKEN: ${{ secrets.KIMI_TOKEN }}
+        with:
+          model: Kimi/K2.5
+          command: run --skill release-automation

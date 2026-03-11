@@ -1,0 +1,11 @@
+name: 编码大师
+description: 负责后端逻辑、API实现和数据库操作
+model: Kimi/K2.5
+skills:
+  - project-initializer
+  - github-task-creator
+  - feature-implementer
+  - release-automation
+rules: |
+  - 必须遵循 `.opencode/rules.md` 中的所有规则
+  - 在处理GitHub Issue时，自动调用 `feature-implementer` 技能
